@@ -1,32 +1,3 @@
-## 目录
-
-[[Typing Learner QQ群：704553222](https://github.com/tangshimin/MuJing/wiki/%E5%B9%95%E5%A2%83%20QQ%E7%BE%A4%EF%BC%9A704553222)](幕境 QQ群：704553222)
-
-[[如何用 MKV 视频生成词库](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E7%94%A8%20MKV%20%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90%E8%AF%8D%E5%BA%93)](#如何用 MKV 视频生成词库)
-
-[[如何用字幕生成词库](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E7%94%A8%E5%AD%97%E5%B9%95%E7%94%9F%E6%88%90%E8%AF%8D%E5%BA%93)](#如何用字幕生成词库)
-
-[[如何用文档生成词库](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E7%94%A8%E6%96%87%E6%A1%A3%E7%94%9F%E6%88%90%E8%AF%8D%E5%BA%93)](#如何用文档生成词库)
-
-[[如何下载 YouTube 视频](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E4%B8%8B%E8%BD%BD%20YouTube%20%E8%A7%86%E9%A2%91)](#如何下载 YouTube 视频)
-
-[[编辑单词](https://github.com/tangshimin/MuJing/wiki/_new)]()
-
-[[链接字幕词库](https://github.com/tangshimin/MuJing/wiki/_new)]()
-
-[[字幕以及资源下载](https://github.com/tangshimin/MuJing/wiki/_new#%E5%AD%97%E5%B9%95%E4%BB%A5%E5%8F%8A%E8%B5%84%E6%BA%90%E4%B8%8B%E8%BD%BD)](#字幕以及资源下载)
-
-[[如何把从 TED 官网下载的 MP4 视频转换成 MKV 视频](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E6%8A%8A%E4%BB%8E%20TED%20%E5%AE%98%E7%BD%91%E4%B8%8B%E8%BD%BD%E7%9A%84%20MP4%20%E8%A7%86%E9%A2%91%E8%BD%AC%E6%8D%A2%E6%88%90%20MKV%20%E8%A7%86%E9%A2%91)](#如何把从 TED 官网下载的 MP4 视频转换成 MKV 视频)
-
-[[如何封装一个 MKV 视频](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E5%B0%81%E8%A3%85%E4%B8%80%E4%B8%AA%20MKV%20%E8%A7%86%E9%A2%91)](#如何封装一个 MKV 视频)
-
-[[如何删除 MKV 视频里的字幕](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E5%88%A0%E9%99%A4%20MKV%20%E8%A7%86%E9%A2%91%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95)](#如何删除 MKV 视频里的字幕)
-
-[[如何替换 MKV 视频里的字幕](https://github.com/tangshimin/MuJing/wiki/_new#%E5%A6%82%E4%BD%95%E6%9B%BF%E6%8D%A2%20MKV%20%E8%A7%86%E9%A2%91%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95)](#如何替换 MKV 视频里的字幕)
-
-[[设置 MKV 文件里的字幕的语言属性](https://github.com/tangshimin/MuJing/wiki/_new#%E8%AE%BE%E7%BD%AE%20MKV%20%E6%96%87%E4%BB%B6%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95%E7%9A%84%E8%AF%AD%E8%A8%80%E5%B1%9E%E6%80%A7)](#设置 MKV 文件里的字幕的语言属性)
-
-[[幕境已损坏，无法安装的解决方法](https://github.com/tangshimin/MuJing/wiki/_new#%E5%B9%95%E5%A2%83%E5%B7%B2%E6%8D%9F%E5%9D%8F%EF%BC%8C%E6%97%A0%E6%B3%95%E5%AE%89%E8%A3%85%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95)](#幕境已损坏，无法安装的解决方法)
 
 ## 幕境 QQ群：704553222
 
