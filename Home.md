@@ -1,7 +1,36 @@
+## 目录
+
+[幕境 QQ群：704553222](幕境 QQ群：704553222)
+
+[如何用 MKV 视频生成词库](#如何用 MKV 视频生成词库)
+
+[如何用字幕生成词库](#如何用字幕生成词库)
+
+[如何用文档生成词库](#如何用文档生成词库)
+
+[如何下载 YouTube 视频](#如何下载 YouTube 视频)
+
+[编辑单词](#编辑单词)
+
+[链接字幕词库](#链接字幕词库)
+
+[字幕以及资源下载](#字幕以及资源下载)
+
+[如何把从 TED 官网下载的 MP4 视频转换成 MKV 视频](#如何把从 TED 官网下载的 MP4 视频转换成 MKV 视频)
+
+[如何封装一个 MKV 视频](#如何封装一个 MKV 视频)
+
+[如何删除 MKV 视频里的字幕](#如何删除 MKV 视频里的字幕)
+
+[如何替换 MKV 视频里的字幕](#如何替换 MKV 视频里的字幕)
+
+[设置 MKV 文件里的字幕的语言属性](#设置 MKV 文件里的字幕的语言属性)
+
+[幕境已损坏，无法安装的解决方法](#幕境已损坏，无法安装的解决方法)
 
 ## 幕境 QQ群：704553222
 
-[[Typing Learner QQ群：704553222](https://qm.qq.com/cgi-bin/qm/qr?k=AKo2dmFe1I59i2ZL2D3EYm4nMicEVlgr&jump_from=webapi)](https://qm.qq.com/cgi-bin/qm/qr?k=AKo2dmFe1I59i2ZL2D3EYm4nMicEVlgr&jump_from=webapi)
+[幕境QQ群：704553222](https://qm.qq.com/cgi-bin/qm/qr?k=AKo2dmFe1I59i2ZL2D3EYm4nMicEVlgr&jump_from=webapi)
 
 ![QQ群二维码](https://user-images.githubusercontent.com/16540656/180724439-340b7645-32ae-47dd-979d-9ad67d4a544a.png)
 
@@ -10,21 +39,21 @@
 > 从 MKV 生成的词库，每个单词最多匹配三条字幕。
 
 1. 打开从 MKV 生成词库窗口，然后选择 MKV 视频，也可以拖放文件到窗口快速打开（最新版支持批量生成词库），<br>
-   然后选择字幕轨道，再点击`开始`按钮。（视频来源于[[Sintel](https://www.youtube.com/watch?v=eRsGyueVLvQ)](https://www.youtube.com/watch?v=eRsGyueVLvQ)）
+   然后选择字幕轨道，再点击`开始`按钮。（视频来源于[Sintel](https://www.youtube.com/watch?v=eRsGyueVLvQ)）
 
-    ![MKV-1](https://user-images.githubusercontent.com/16540656/184280794-baff70c0-c05d-4cc6-9b3c-7c866437a0f2.png)
+   ![MKV-1](https://user-images.githubusercontent.com/16540656/184280794-baff70c0-c05d-4cc6-9b3c-7c866437a0f2.png)
 
-    > 英国国家语料库(BNC) 和当代语料库(COCA)里的词频顺序介绍<br>
-    > BNC 词频统计的是最近几百年的历史各类英文资料，而当代语料库只统计了最近 20 年的，为什么两者都要提供呢？很简单，quay（码头）这个词在当代语料库(COCA)里排两万以外，你可能觉得是个没必要掌握的生僻词，而 BNC里面却排在第 8906 名，基本算是一个高频词，为啥呢？可以想象过去航海还是一个重要的交通工具，所以以往的各类文字资料对这个词提的比较多，你要看懂 19 世纪即以前的各类名著，你会发现 BNC 的词频很管用。而你要阅读各类现代杂志，当代语料库的作用就体现出来了，比如 Taliban（塔利班），在 BNC 词频里基本就没收录（没进前 20 万词汇），而在当代语料库里，它已经冒到 6089 号了，高频中的高频。BNC 较为全面和传统，针对性学习能帮助你阅读各类国外帝王将相的文学名著，当代语料库较为现代和实时，以和科技紧密相关。所以两者搭配，干活不累。[1]
+   > 英国国家语料库(BNC) 和当代语料库(COCA)里的词频顺序介绍<br>
+   > BNC 词频统计的是最近几百年的历史各类英文资料，而当代语料库只统计了最近 20 年的，为什么两者都要提供呢？很简单，quay（码头）这个词在当代语料库(COCA)里排两万以外，你可能觉得是个没必要掌握的生僻词，而 BNC里面却排在第 8906 名，基本算是一个高频词，为啥呢？可以想象过去航海还是一个重要的交通工具，所以以往的各类文字资料对这个词提的比较多，你要看懂 19 世纪即以前的各类名著，你会发现 BNC 的词频很管用。而你要阅读各类现代杂志，当代语料库的作用就体现出来了，比如 Taliban（塔利班），在 BNC 词频里基本就没收录（没进前 20 万词汇），而在当代语料库里，它已经冒到 6089 号了，高频中的高频。BNC 较为全面和传统，针对性学习能帮助你阅读各类国外帝王将相的文学名著，当代语料库较为现代和实时，以和科技紧密相关。所以两者搭配，干活不累。[1]
 
 
 2. 在左边的预览区可以看到程序生成的单词。你可以点击左边的过滤词频顺序为0的词，词频为 0 的词包括简单的字母和数字还有一些没有收录进词频顺序的生僻词。
 
    ![MKV-2](https://user-images.githubusercontent.com/16540656/184280797-090712dc-fdf3-41ba-a1e3-6e5d04855747.png)
 
- 3. 可以勾选【过滤 COCA 词频前 1000 的单词】或【过滤 BNC 词频前 1000 的单词】，过滤最常见的 1000 词，这个值可以改成 2000，或 3000。
+3. 可以勾选【过滤 COCA 词频前 1000 的单词】或【过滤 BNC 词频前 1000 的单词】，过滤最常见的 1000 词，这个值可以改成 2000，或 3000。
 
-    ![MKV-7](https://user-images.githubusercontent.com/16540656/184280790-9c7aa113-7bb1-40f3-b2cf-c9534536d541.png)
+   ![MKV-7](https://user-images.githubusercontent.com/16540656/184280790-9c7aa113-7bb1-40f3-b2cf-c9534536d541.png)
 
 4. 还可以把所有的派生词替换为原型词。
 
@@ -37,7 +66,7 @@
 6. 经过前面的过滤之后，还是有你很熟悉的词，比如你已经过了很熟悉牛津核心5000词了，<br>
    点击左边的内置词库，然后选择：牛津核心词 -> The_Oxford_5000，选择之后的单词是不是少了很多。
 
-    ![MKV-5](https://user-images.githubusercontent.com/16540656/184280802-743c6d3c-51da-4ee1-a675-16fd04bf2a82.png)
+   ![MKV-5](https://user-images.githubusercontent.com/16540656/184280802-743c6d3c-51da-4ee1-a675-16fd04bf2a82.png)
 
 7. 如果还有你熟悉的词，可以先把排序改成【按 COCA 词频排序】或【按 BNC 词频排序】，这样熟悉的单词就会出现在最前面。再使用鼠标单击单词的右上角的删除按钮，删除的单词会添加到熟悉词库。
 
@@ -54,21 +83,21 @@
 ## 如何用字幕生成词库
 
 1. 打开从字幕生成词库窗口，然后选择 SRT 字幕，也可以拖放文件到窗口快速打开，<br>
-   然后选择对应的视频，再然后点击`开始`按钮。字幕来源于[[Sintel](https://durian.blender.org/)](https://durian.blender.org/)
+   然后选择对应的视频，再然后点击`开始`按钮。字幕来源于[Sintel](https://durian.blender.org/)
 
-    ![Subtitles-1](https://user-images.githubusercontent.com/16540656/179671467-3290ad2a-38e7-42a3-813a-6fcfe0ad6da1.png)
+   ![Subtitles-1](https://user-images.githubusercontent.com/16540656/179671467-3290ad2a-38e7-42a3-813a-6fcfe0ad6da1.png)
 
-    > 英国国家语料库(BNC) 和当代语料库(COCA)里的词频顺序介绍<br>
-    > BNC 词频统计的是最近几百年的历史各类英文资料，而当代语料库只统计了最近 20 年的，为什么两者都要提供呢？很简单，quay（码头）这个词在当代语料库(COCA)里排两万以外，你可能觉得是个没必要掌握的生僻词，而 BNC里面却排在第 8906 名，基本算是一个高频词，为啥呢？可以想象过去航海还是一个重要的交通工具，所以以往的各类文字资料对这个词提的比较多，你要看懂 19 世纪即以前的各类名著，你会发现 BNC 的词频很管用。而你要阅读各类现代杂志，当代语料库的作用就体现出来了，比如 Taliban（塔利班），在 BNC 词频里基本就没收录（没进前 20 万词汇），而在当代语料库里，它已经冒到 6089 号了，高频中的高频。BNC 较为全面和传统，针对性学习能帮助你阅读各类国外帝王将相的文学名著，当代语料库较为现代和实时，以和科技紧密相关。所以两者搭配，干活不累。[1]
+   > 英国国家语料库(BNC) 和当代语料库(COCA)里的词频顺序介绍<br>
+   > BNC 词频统计的是最近几百年的历史各类英文资料，而当代语料库只统计了最近 20 年的，为什么两者都要提供呢？很简单，quay（码头）这个词在当代语料库(COCA)里排两万以外，你可能觉得是个没必要掌握的生僻词，而 BNC里面却排在第 8906 名，基本算是一个高频词，为啥呢？可以想象过去航海还是一个重要的交通工具，所以以往的各类文字资料对这个词提的比较多，你要看懂 19 世纪即以前的各类名著，你会发现 BNC 的词频很管用。而你要阅读各类现代杂志，当代语料库的作用就体现出来了，比如 Taliban（塔利班），在 BNC 词频里基本就没收录（没进前 20 万词汇），而在当代语料库里，它已经冒到 6089 号了，高频中的高频。BNC 较为全面和传统，针对性学习能帮助你阅读各类国外帝王将相的文学名著，当代语料库较为现代和实时，以和科技紧密相关。所以两者搭配，干活不累。[1]
 
 
 2. 在左边的预览区可以看到程序生成的单词。你可以点击左边的过滤词频顺序为0的词，词频为 0 的词包括简单的字母和数字还有一些没有收录进词频顺序的生僻词。
 
    ![MKV-2](https://user-images.githubusercontent.com/16540656/184280797-090712dc-fdf3-41ba-a1e3-6e5d04855747.png)
 
- 3. 可以勾选【过滤 COCA 词频前 1000 的单词】或【过滤 BNC 词频前 1000 的单词】，过滤最常见的 1000 词，这个值可以改成 2000，或 3000。
+3. 可以勾选【过滤 COCA 词频前 1000 的单词】或【过滤 BNC 词频前 1000 的单词】，过滤最常见的 1000 词，这个值可以改成 2000，或 3000。
 
-    ![MKV-7](https://user-images.githubusercontent.com/16540656/184280790-9c7aa113-7bb1-40f3-b2cf-c9534536d541.png)
+   ![MKV-7](https://user-images.githubusercontent.com/16540656/184280790-9c7aa113-7bb1-40f3-b2cf-c9534536d541.png)
 
 4. 还可以把所有的派生词替换为原型词。
 
@@ -81,7 +110,7 @@
 6. 经过前面的过滤之后，还是有你很熟悉的词，比如你已经过了很熟悉牛津核心5000词了，<br>
    点击左边的内置词库，然后选择：牛津核心词 -> The_Oxford_5000，选择之后的单词是不是少了很多。
 
-    ![MKV-5](https://user-images.githubusercontent.com/16540656/184280802-743c6d3c-51da-4ee1-a675-16fd04bf2a82.png)
+   ![MKV-5](https://user-images.githubusercontent.com/16540656/184280802-743c6d3c-51da-4ee1-a675-16fd04bf2a82.png)
 
 7. 如果还有你熟悉的词，可以先把排序改成【按 COCA 词频排序】或【按 BNC 词频排序】，这样熟悉的单词就会出现在最前面。再使用鼠标单击单词的右上角的删除按钮，删除的单词会添加到熟悉词库。
 
@@ -93,26 +122,26 @@
 
 9. 词库不要保存到应用程序的安装目录，升级的时候要先卸载软件，卸载的时候会把安装目录删除。如果你想把内置词库和生成的词库放到一起，可以把内置的词库复制出来。
 
-[1] [[https://github.com/skywind3000/ECDICT#单词标注](https://github.com/skywind3000/ECDICT#%E5%8D%95%E8%AF%8D%E6%A0%87%E6%B3%A8)](https://github.com/skywind3000/ECDICT#%E5%8D%95%E8%AF%8D%E6%A0%87%E6%B3%A8)
+[1] [https://github.com/skywind3000/ECDICT#单词标注](https://github.com/skywind3000/ECDICT#%E5%8D%95%E8%AF%8D%E6%A0%87%E6%B3%A8)
 
 ## 如何用文档生成词库
 
 1. 打开从文档生成词库窗口,然后选择文档，可以拖放文件到窗口快速打开，点击分析按钮。<br>
-   文档来源于[[AndroidNotesForProfessionals](https://goalkicker.com/AndroidBook/)](https://goalkicker.com/AndroidBook/)
+   文档来源于[AndroidNotesForProfessionals](https://goalkicker.com/AndroidBook/)
 
-    ![document-1](https://user-images.githubusercontent.com/16540656/179672759-0a962e61-4d49-4c8e-a38f-95d04a9773fd.png)
+   ![document-1](https://user-images.githubusercontent.com/16540656/179672759-0a962e61-4d49-4c8e-a38f-95d04a9773fd.png)
 
-    > 英国国家语料库(BNC) 和当代语料库(COCA)里的词频顺序介绍<br>
-    > BNC 词频统计的是最近几百年的历史各类英文资料，而当代语料库只统计了最近 20 年的，为什么两者都要提供呢？很简单，quay（码头）这个词在当代语料库(COCA)里排两万以外，你可能觉得是个没必要掌握的生僻词，而 BNC里面却排在第 8906 名，基本算是一个高频词，为啥呢？可以想象过去航海还是一个重要的交通工具，所以以往的各类文字资料对这个词提的比较多，你要看懂 19 世纪即以前的各类名著，你会发现 BNC 的词频很管用。而你要阅读各类现代杂志，当代语料库的作用就体现出来了，比如 Taliban（塔利班），在 BNC 词频里基本就没收录（没进前 20 万词汇），而在当代语料库里，它已经冒到 6089 号了，高频中的高频。BNC 较为全面和传统，针对性学习能帮助你阅读各类国外帝王将相的文学名著，当代语料库较为现代和实时，以和科技紧密相关。所以两者搭配，干活不累。[1]
+   > 英国国家语料库(BNC) 和当代语料库(COCA)里的词频顺序介绍<br>
+   > BNC 词频统计的是最近几百年的历史各类英文资料，而当代语料库只统计了最近 20 年的，为什么两者都要提供呢？很简单，quay（码头）这个词在当代语料库(COCA)里排两万以外，你可能觉得是个没必要掌握的生僻词，而 BNC里面却排在第 8906 名，基本算是一个高频词，为啥呢？可以想象过去航海还是一个重要的交通工具，所以以往的各类文字资料对这个词提的比较多，你要看懂 19 世纪即以前的各类名著，你会发现 BNC 的词频很管用。而你要阅读各类现代杂志，当代语料库的作用就体现出来了，比如 Taliban（塔利班），在 BNC 词频里基本就没收录（没进前 20 万词汇），而在当代语料库里，它已经冒到 6089 号了，高频中的高频。BNC 较为全面和传统，针对性学习能帮助你阅读各类国外帝王将相的文学名著，当代语料库较为现代和实时，以和科技紧密相关。所以两者搭配，干活不累。[1]
 
 
 2. 在左边的预览区可以看到程序生成的单词。你可以点击左边的过滤词频顺序为0的词，词频为 0 的词包括简单的字母和数字还有一些没有收录进词频顺序的生僻词。
 
    ![MKV-2](https://user-images.githubusercontent.com/16540656/184280797-090712dc-fdf3-41ba-a1e3-6e5d04855747.png)
 
- 3. 可以勾选【过滤 COCA 词频前 1000 的单词】或【过滤 BNC 词频前 1000 的单词】，过滤最常见的 1000 词，这个值可以改成 2000，或 3000。
+3. 可以勾选【过滤 COCA 词频前 1000 的单词】或【过滤 BNC 词频前 1000 的单词】，过滤最常见的 1000 词，这个值可以改成 2000，或 3000。
 
-    ![MKV-7](https://user-images.githubusercontent.com/16540656/184280790-9c7aa113-7bb1-40f3-b2cf-c9534536d541.png)
+   ![MKV-7](https://user-images.githubusercontent.com/16540656/184280790-9c7aa113-7bb1-40f3-b2cf-c9534536d541.png)
 
 4. 还可以把所有的派生词替换为原型词。
 
@@ -125,7 +154,7 @@
 6. 经过前面的过滤之后，还是有你很熟悉的词，比如你已经过了很熟悉牛津核心5000词了，<br>
    点击左边的内置词库，然后选择：牛津核心词 -> The_Oxford_5000，选择之后的单词是不是少了很多。
 
-    ![MKV-5](https://user-images.githubusercontent.com/16540656/184280802-743c6d3c-51da-4ee1-a675-16fd04bf2a82.png)
+   ![MKV-5](https://user-images.githubusercontent.com/16540656/184280802-743c6d3c-51da-4ee1-a675-16fd04bf2a82.png)
 
 7. 如果还有你熟悉的词，可以先把排序改成【按 COCA 词频排序】或【按 BNC 词频排序】，这样熟悉的单词就会出现在最前面。再使用鼠标单击单词的右上角的删除按钮，删除的单词会添加到熟悉词库。
 
@@ -141,16 +170,14 @@
 
 ## 如何下载 YouTube 视频
 
-[[youtube-dl](https://github.com/ytdl-org/youtube-dl)](https://github.com/ytdl-org/youtube-dl) 命令行下载工具
-
+[youtube-dl](https://github.com/ytdl-org/youtube-dl) 命令行下载工具
 ```shell
 # 下载英语字幕和视频
 youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
 ```
+[Open Video Downloader](https://github.com/jely2002/youtube-dl-gui)
 
-[[Open Video Downloader](https://github.com/jely2002/youtube-dl-gui)](https://github.com/jely2002/youtube-dl-gui)
-
-[[下载 YouTube 视频](https://zh.wikihow.com/%E4%B8%8B%E8%BD%BDYouTube%E8%A7%86%E9%A2%91)](https://zh.wikihow.com/%E4%B8%8B%E8%BD%BDYouTube%E8%A7%86%E9%A2%91)
+[下载 YouTube 视频](https://zh.wikihow.com/%E4%B8%8B%E8%BD%BDYouTube%E8%A7%86%E9%A2%91)
 
 ## 编辑单词
 
@@ -194,7 +221,7 @@ youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
 
 ## 如何封装一个 MKV 视频
 
-1. 打开 [[MKVToolNix](https://mkvtoolnix.download/)](https://mkvtoolnix.download/)，选择混流器。
+1. 打开 [MKVToolNix](https://mkvtoolnix.download/)，选择混流器。
 
 2. 推荐使用这种方式命名视频文件和字幕文件：
 
@@ -208,10 +235,8 @@ youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
 
 ## 如何删除 MKV 视频里的字幕
 
-1. 打开 [[MKVToolNix](https://mkvtoolnix.download/)](https://mkvtoolnix.download/)，选择混流器。
-
+1. 打开 [MKVToolNix](https://mkvtoolnix.download/)，选择混流器。
 2. 把 MKV 文件和字幕文件添加到输入文件
-
 3. 要删除 MKV 文件里的某个字幕，点击字幕前面的勾选框，或者双击字幕，把`复制项目`设置为`否`。
 
    ![edit-mkv-5](https://user-images.githubusercontent.com/16540656/178650041-edc5d260-2a43-413f-8b7d-28635741666a.png)
@@ -220,16 +245,13 @@ youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
 
 ## 如何替换 MKV 视频里的字幕
 
-1. 打开 [[MKVToolNix](https://mkvtoolnix.download/)](https://mkvtoolnix.download/)，选择混流器。
-
+1. 打开 [MKVToolNix](https://mkvtoolnix.download/)，选择混流器。
 2. 把 MKV 文件和字幕文件添加到输入文件
-
 3. 要删除 MKV 文件里的某个字幕，点击字幕前面的勾选框，或者双击字幕，把`复制项目`设置为`否`。
 
    ![edit-mkv-5](https://user-images.githubusercontent.com/16540656/178650041-edc5d260-2a43-413f-8b7d-28635741666a.png)
 
-4. [[设置字幕的语言属性](https://github.com/tangshimin/typing-learner/wiki/%E8%AE%BE%E7%BD%AE-MKV-%E6%96%87%E4%BB%B6%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95%E7%9A%84%E8%AF%AD%E8%A8%80)](https://github.com/tangshimin/typing-learner/wiki/%E8%AE%BE%E7%BD%AE-MKV-%E6%96%87%E4%BB%B6%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95%E7%9A%84%E8%AF%AD%E8%A8%80)
-
+4. [设置字幕的语言属性](https://github.com/tangshimin/typing-learner/wiki/%E8%AE%BE%E7%BD%AE-MKV-%E6%96%87%E4%BB%B6%E9%87%8C%E7%9A%84%E5%AD%97%E5%B9%95%E7%9A%84%E8%AF%AD%E8%A8%80)
 5. 点击【开始混流】
 
 ## 设置 MKV 文件里的字幕的语言属性
@@ -237,17 +259,14 @@ youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
 批量生成词库是根据 MKV 视频里的字幕的语言选择字幕的，如果视频没有设置语言属性，就会跳过。
 
 
-1. 首先下载安装 [[MKVToolNix](https://mkvtoolnix.download/)](https://mkvtoolnix.download/)
-
+1. 首先下载安装 [MKVToolNix](https://mkvtoolnix.download/)
 2. 选择【混流器】
-
 3. 打开要修改的 MKV 视频
-
 4. 选择要修改的字幕，然后查看右边的【语言(L)】选项，如果是`English(en)`,需要修改，点击蓝色的 `English(en)`
 
    ![edit-mkv-2](https://user-images.githubusercontent.com/16540656/178134123-3d91fc1f-6545-4ebe-bf3b-dfe74c9b2f22.png)
 
-5. 选择 【Free-form input】,如果是美国英语把 `en` 改成 `en-US`,如果是英国英语就改成 `en-GB`,其它国家可以参考 [[IETF language tags](https://gist.github.com/traysr/2001377)](https://gist.github.com/traysr/2001377) 然后点击 OK。
+5. 选择 【Free-form input】,如果是美国英语把 `en` 改成 `en-US`,如果是英国英语就改成 `en-GB`,其它国家可以参考 [IETF language tags](https://gist.github.com/traysr/2001377) 然后点击 OK。
 
    ![edit-mkv-3](https://user-images.githubusercontent.com/16540656/178134237-b181fca2-350f-477f-8287-e0671b83b352.png)
 
@@ -257,19 +276,19 @@ youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
 
 ## 字幕以及资源下载
 
-字幕下载推荐 [[SubHD](https://subhd.tv/)](https://subhd.tv/) 下载，国内字幕组制作的字幕都会上传到这个网站，也可以在这个网站找到片源。
+字幕下载推荐 [SubHD](https://subhd.tv/) 下载，国内字幕组制作的字幕都会上传到这个网站，也可以在这个网站找到片源。
 
 资源下载推荐 rarbg，网址可以自行搜索，有各种不用翻墙的镜像网址。
 
-BT 资源搜索推荐 [[iDope](https://idope.se/)](https://idope.se/) 界面简洁没有广告。
+BT 资源搜索推荐 [iDope](https://idope.se/) 界面简洁没有广告。
 
-BT 资源下载推荐 [[qBittorrent](https://www.qbittorrent.org/)](https://www.qbittorrent.org/)，开源软件，下载的时候选择先下载首尾文件块，下载好首尾文件块就可以播放了，再设置按顺序下载，就可以一边下载一边播放。
+BT 资源下载推荐 [qBittorrent](https://www.qbittorrent.org/)，开源软件，下载的时候选择先下载首尾文件块，下载好首尾文件块就可以播放了，再设置按顺序下载，就可以一边下载一边播放。
 
 ## 如何把从 TED 官网下载的 MP4 视频转换成 MKV 视频
 
 从 TED 官网下载的 MP4 视频已经封装了多国语言的字幕，所以不用单独下载字幕，只需要把 MP4 转换成 MKV 即可。
 
-1. 打开 [[格式工厂](http://www.pcfreetime.com/formatfactory/CN/index.html)](http://www.pcfreetime.com/formatfactory/CN/index.html),选择 `→ MKV`
+1. 打开 [格式工厂](http://www.pcfreetime.com/formatfactory/CN/index.html),选择 `→ MKV`
 
    ![edit-mkv-6](https://user-images.githubusercontent.com/16540656/178690088-9187f14b-0276-4094-bca3-11170f439408.png)
 
@@ -305,9 +324,9 @@ BT 资源下载推荐 [[qBittorrent](https://www.qbittorrent.org/)](https://www.
    sudo spctl --master-disable
       ```
 
-      然后按回车，输入系统登录密码（密码不会显示），再按回车确定。
+   然后按回车，输入系统登录密码（密码不会显示），再按回车确定。
 
-   3.3  重新打开 **系统偏好设置** > **安全性与隐私**将应用来源设定为 **任何来源** 
+   3.3  重新打开 **系统偏好设置** > **安全性与隐私**将应用来源设定为 **任何来源**
 
 4. 如果你之前已经设置了 **任何来源**，也要打开 **安全性与隐私**  >  **通用**  > 点击左下角的锁，**把锁解开** ，然后再打开终端输入以下命令绕过公证：
 
