@@ -201,6 +201,7 @@ youtube-dl.exe --sub-lang en --convert-subs srt --write-sub URL
    把字幕文件添加到输入文件后不用更改语言标签。使用视频播放器播放视频时，会自动加载这个字幕文件。
 
 3. 把 视频文件和字幕文件添加到输入文件。
+![image](https://user-images.githubusercontent.com/16540656/219934377-6c6e822d-098d-4166-9138-0a3d28eb0598.png)
 
 4. 点击【开始混流】
 
